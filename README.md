@@ -10,9 +10,9 @@
 - Öğrenci No: 250053422
 - Program: Bilgisayar Programcılığı
 - GitHub Kullanıcı Adı: berraksuozcann
-- GitHub Repo Linki: https://github.com/berraksuozcann/bpr103-odev2-api-250053422 , https://github.com/berraksuozcann/bpr103-odev2-web-250053422
-- Yayın Adresi (Ön Yüz): (GitHub Pages adresi buraya gelecek)
-- API Adresi: (Render adresi buraya gelecek)
+- GitHub Repo Linki: https://github.com/berraksuozcann/bpr103-odev2-api-250053422 
+- Yayın Adresi (Ön Yüz):
+- API Adresi: 
 
 ## Çalıştırma
 ```bash
