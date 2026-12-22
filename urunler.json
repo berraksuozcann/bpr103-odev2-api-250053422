@@ -1,0 +1,19 @@
+[
+  { "id": 1, "ad": "Turk Kahvesi", "kategori": "kahve", "fiyat": 60, "aciklama": "Geleneksel Turk kahvesi.", "vejetaryen": true, "stokta": true },
+  { "id": 2, "ad": "Espresso", "kategori": "kahve", "fiyat": 50, "aciklama": "Yogun espresso.", "vejetaryen": true, "stokta": true },
+  { "id": 3, "ad": "Latte", "kategori": "kahve", "fiyat": 75, "aciklama": "Sutlu latte.", "vejetaryen": true, "stokta": true },
+  { "id": 4, "ad": "Cappuccino", "kategori": "kahve", "fiyat": 70, "aciklama": "Kopuklu cappuccino.", "vejetaryen": true, "stokta": false },
+  { "id": 5, "ad": "Filtre Kahve", "kategori": "kahve", "fiyat": 55, "aciklama": "Hafif filtre kahve.", "vejetaryen": true, "stokta": true },
+  { "id": 6, "ad": "Limonata", "kategori": "soguk-icecek", "fiyat": 45, "aciklama": "Taze limonata.", "vejetaryen": true, "stokta": true },
+  { "id": 7, "ad": "Ice Tea", "kategori": "soguk-icecek", "fiyat": 40, "aciklama": "Soguk cay.", "vejetaryen": true, "stokta": true },
+  { "id": 8, "ad": "Milkshake", "kategori": "soguk-icecek", "fiyat": 80, "aciklama": "Cikolatali milkshake.", "vejetaryen": true, "stokta": true },
+  { "id": 9, "ad": "Smoothie", "kategori": "soguk-icecek", "fiyat": 70, "aciklama": "Meyveli smoothie.", "vejetaryen": true, "stokta": false },
+  { "id": 10, "ad": "Cheesecake", "kategori": "tatli", "fiyat": 90, "aciklama": "Kremali cheesecake.", "vejetaryen": true, "stokta": true },
+  { "id": 11, "ad": "Brownie", "kategori": "tatli", "fiyat": 75, "aciklama": "Cikolatali brownie.", "vejetaryen": true, "stokta": true },
+  { "id": 12, "ad": "Baklava", "kategori": "tatli", "fiyat": 85, "aciklama": "Antep fistikli baklava.", "vejetaryen": true, "stokta": true },
+  { "id": 13, "ad": "Tiramisu", "kategori": "tatli", "fiyat": 95, "aciklama": "Italyan tiramisu.", "vejetaryen": true, "stokta": true },
+  { "id": 14, "ad": "Tost", "kategori": "atistirmalik", "fiyat": 65, "aciklama": "Peynirli tost.", "vejetaryen": false, "stokta": true },
+  { "id": 15, "ad": "Sandwich", "kategori": "atistirmalik", "fiyat": 70, "aciklama": "Tavuklu sandwich.", "vejetaryen": false, "stokta": true },
+  { "id": 16, "ad": "Patates Kizartmasi", "kategori": "atistirmalik", "fiyat": 50, "aciklama": "Crispy patates.", "vejetaryen": true, "stokta": true },
+  { "id": 17, "ad": "Pizza Dilim", "kategori": "atistirmalik", "fiyat": 80, "aciklama": "Margarita pizza.", "vejetaryen": true, "stokta": true }
+]
